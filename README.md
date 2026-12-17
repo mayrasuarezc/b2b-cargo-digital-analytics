@@ -32,6 +32,7 @@ py -m pip install -r requirements.txt
 py scripts/analyze_events.py
 ```
 Creates `data/synthetic_events.csv` and `outputs/` CSV summaries. Synthetic data is clearly labelled and separate from your GA4 property.
+<img width="808" height="485" alt="image" src="https://github.com/user-attachments/assets/e152b704-c622-40f9-ba25-72ff8936dc40" />
 
 ## SQL and Power BI
 - SQL examples: `sql/`
