@@ -1,65 +1,330 @@
-# B2B Cargo Digital Analytics
-**Portfolio project | GA4 · Google Tag Manager · Data Layer · SQL · Python · Power BI**
+# NorthStar Cargo | B2B Digital & Cargo Analytics
 
-A fictional B2B air-cargo website for demonstrating digital analytics implementation, event tracking, data quality, funnel analysis and reporting.
+**Portfolio project · Digital Analytics · Customer Journey · Commercial Performance · Operational Analytics**
 
-> The website, company, customers and shipment examples are fictional. GA4/GTM connection is optional and requires your own Google accounts. Never enter real customer data.
+An end-to-end analytics project built around a fictional B2B air-cargo company. It combines website event tracking, conversion funnel analysis, commercial performance and shipment operations to demonstrate how digital and business data can support decision-making.
 
-## Architecture
+The project is designed around analytics challenges relevant to the air-cargo industry, including digital customer journeys, quote conversion, route performance and delivery reliability.
+
+> **Data disclaimer:** NorthStar Cargo is fictional. All users, events, quotes, shipments and financial figures are synthetically generated for educational and portfolio purposes. They do not represent real company or airline performance.
+
+---
+
+## Project objectives
+
+- Design a structured event-tracking plan for a B2B cargo website.
+- Analyse user behaviour and identify friction in the online quotation journey.
+- Connect digital sessions with commercial quotation outcomes.
+- Analyse quoted value, quote acceptance and performance by route and service.
+- Evaluate shipment delivery performance and investigate delay drivers.
+- Validate data consistency using Python and SQL.
+
+## Project architecture
+
 ```text
-Demo website -> dataLayer -> Google Tag Manager -> GA4 -> optional BigQuery
-Synthetic CSV -> SQL + Python -> Power BI dashboard
+                  DIGITAL EXPERIENCE
+                         |
+                  NorthStar Cargo
+                    Demo website
+                         |
+                  Event tracking plan
+                         |
+                   dataLayer / GTM
+                         |
+                  GA4 (optional setup)
+                         |
+              Digital analytics dataset
+                         |
+                         v
+                  PYTHON + DUCKDB
+                         |
+              Data validation & analysis
+                         |
+              +----------+----------+
+              |          |          |
+           Events      Quotes    Shipments
+              |          |          |
+              +----------+----------+
+                         |
+                  BUSINESS ANALYSIS
+                         |
+              +----------+----------+
+              |                     |
+        Looker Studio            Power BI
+        Digital analytics     Commercial & operations
+          (in progress)          (in progress)
 ```
 
-## Run locally
-Requirements: Python 3 and a browser. In PowerShell, from this folder:
+GA4 and GTM require configuration with personal Google accounts. The synthetic datasets can be analysed independently without a live GA4 connection.
+
+## Datasets
+
+The project uses three related synthetic datasets:
+
+| Dataset | Description | Main purpose |
+|---|---|---|
+| `synthetic_events.csv` | Website interactions and session events | Digital behaviour and conversion funnel |
+| `synthetic_quotes.csv` | Customer quotation requests and outcomes | Commercial performance |
+| `synthetic_shipments.csv` | Shipments linked to accepted quotes | Operational performance |
+
+### Data model
+
+```text
+Events                         Quotes                     Shipments
+------                         ------                     ---------
+session_id  ---------------->  session_id
+                               quote_id  ----------------> quote_id
+                               user_id                    shipment_id
+                               quote_status               revenue_eur
+                               quoted_revenue_eur         actual_transit_hours
+                                                          on_time
+```
+
+- One session can generate multiple events.
+- A session can generate a quotation.
+- Accepted quotations generate shipments in the synthetic data.
+- Declined quotations do not generate shipments.
+
+## Digital analytics
+
+The website is designed to simulate a B2B cargo customer journey, from initial website interaction to quotation submission.
+
+### Event tracking
+
+The tracking plan covers interactions such as:
+
+- Page views and page context.
+- Call-to-action clicks.
+- Service selection.
+- Shipment tracking interactions.
+- Quote initiation.
+- Quote form progression.
+- Quote submission.
+
+The event specification is documented in [`docs/EVENT_TRACKING_PLAN.md`](docs/EVENT_TRACKING_PLAN.md).
+
+### Conversion funnel
+
+The synthetic dataset currently contains the following results:
+
+| Funnel stage | Sessions | Conversion from start |
+|---|---:|---:|
+| Quote started | 364 | 100.0% |
+| Step 1 completed | 364 | 100.0% |
+| Step 2 completed | 308 | 84.6% |
+| Quote submitted | 219 | 60.2% |
+
+The largest observed drop-off occurs between the second form step and quotation submission. This provides a starting point for investigating potential friction in the quotation journey.
+
+These figures are generated from synthetic data and should be interpreted as demonstration results, not real customer behaviour.
+
+## Commercial analytics
+
+The quotation dataset supports analysis of quotation volume, acceptance and quoted value.
+
+| KPI | Synthetic result |
+|---|---:|
+| Total quotations | 219 |
+| Accepted quotations | 148 |
+| Declined quotations | 71 |
+| Quote acceptance rate | 67.58% |
+| Total quoted value | €1,703,498.38 |
+| Accepted quoted value | €1,074,344.68 |
+| Average quotation value | €7,778.53 |
+
+Potential analytical dimensions include:
+
+- Origin and destination countries.
+- Cargo category.
+- Service type.
+- Weight bands.
+- Quotation status.
+- Quoted value.
+
+## Operational analytics
+
+The shipment dataset enables an analysis of delivery reliability and transit-time performance.
+
+| KPI | Synthetic result |
+|---|---:|
+| Total shipments | 148 |
+| On-time shipments | 62 |
+| Delayed shipments | 86 |
+| On-time delivery rate | 41.89% |
+| Average planned transit time | 60.65 hours |
+| Average actual transit time | 62.22 hours |
+
+### Delay reasons
+
+| Delay reason | Shipments | Share of delayed shipments |
+|---|---:|---:|
+| Customs | 26 | 30.23% |
+| Weather | 24 | 27.91% |
+| Handling delay | 19 | 22.09% |
+| Capacity constraint | 17 | 19.77% |
+
+Customs is the most frequent delay category in this synthetic sample. The results can be used to demonstrate root-cause analysis and operational reporting.
+
+**Important:** shipment revenue is generated from the accepted quotation value in this simulation. It is not an independently modelled accounting or recognised-revenue measure.
+
+## Data quality and validation
+
+Data quality checks are implemented in Python and SQL.
+
+The current validation results include:
+
+- No duplicate quotation IDs.
+- No duplicate shipment IDs.
+- No shipments without a corresponding quotation.
+- No shipments linked to declined quotations.
+- No missing required event identifiers or timestamps.
+- No non-positive quotation weights or values.
+
+Python and DuckDB analysis outputs are generated in the `outputs/` directory.
+
+## Technology stack
+
+| Area | Technologies |
+|---|---|
+| Website | HTML, CSS, JavaScript |
+| Digital analytics | Event tracking plan, dataLayer, Google Tag Manager, GA4 (optional configuration) |
+| Data generation and analysis | Python, pandas |
+| SQL analytics | DuckDB, SQL |
+| Digital reporting | Looker Studio (in development) |
+| Commercial and operational reporting | Power BI, DAX (in development) |
+| Version control | Git, GitHub |
+
+## Repository structure
+
+```text
+b2b-cargo-digital-analytics/
+│
+├── index.html
+├── app.js
+├── config.js
+├── styles.css
+│
+├── data/
+│   ├── synthetic_events.csv
+│   ├── synthetic_quotes.csv
+│   └── synthetic_shipments.csv
+│
+├── docs/
+│   ├── EVENT_TRACKING_PLAN.md
+│   ├── GA4_SETUP.md
+│   ├── GTM_SETUP.md
+│   ├── POWER_BI_GUIDE.md
+│   └── QA_CHECKLIST.md
+│
+├── outputs/
+│   └── Generated analytical CSV files
+│
+├── scripts/
+│   ├── generate_synthetic_data.py
+│   └── analyze_events.py
+│
+├── sql/
+│   ├── cargo_analytics_duckdb.sql
+│   └── Other SQL analysis examples
+│
+├── requirements.txt
+└── README.md
+```
+
+## Run the project locally
+
+### 1. Clone the repository
+
+```powershell
+git clone https://github.com/mayrasuarezc/b2b-cargo-digital-analytics.git
+
+cd b2b-cargo-digital-analytics
+```
+
+### 2. Run the website
+
+Python 3 is required.
+
 ```powershell
 py -m http.server 8000
 ```
-Open http://localhost:8000. Website interactions work even before connecting GTM; events are visible in the browser console.
 
-## Configure GTM and GA4
-1. Follow `docs/GTM_SETUP.md` to create a GTM account and Web container.
-2. Follow `docs/GA4_SETUP.md` to create a GA4 property and Web data stream.
-3. Put your `GTM-XXXXXXX` container ID in `config.js`. Do not put your GA4 Measurement ID there.
-4. In GTM, create a Google tag using your `G-XXXXXXXXXX` Measurement ID and create GA4 Event tags using `docs/EVENT_TRACKING_PLAN.md`.
-5. Use GTM Preview / Tag Assistant and GA4 Realtime/DebugView to validate.
+Open:
 
-## Generate and analyze synthetic data
+```text
+http://localhost:8000
+```
+
+### 3. Install Python dependencies
+
+```powershell
+py -m pip install -r requirements.txt
+```
+
+### 4. Generate synthetic datasets
+
 ```powershell
 py scripts/generate_synthetic_data.py
-py -m pip install -r requirements.txt
+```
+
+### 5. Run the Python analysis
+
+```powershell
 py scripts/analyze_events.py
 ```
-Creates `data/synthetic_events.csv` and `outputs/` CSV summaries. Synthetic data is clearly labelled and separate from your GA4 property.
-<img width="808" height="485" alt="image" src="https://github.com/user-attachments/assets/e152b704-c622-40f9-ba25-72ff8936dc40" />
 
-## SQL and Power BI
-- SQL examples: `sql/`
-- Power BI dashboard instructions and DAX: `docs/POWER_BI_GUIDE.md`
-- GTM testing checklist: `docs/QA_CHECKLIST.md`
+### 6. Run the SQL analysis
 
-## GitHub
-Create an empty GitHub repository called `b2b-cargo-digital-analytics`, then:
 ```powershell
-git init
-git add .
-git status
-git commit -m "Initial commit: B2B cargo digital analytics project"
-git branch -M main
-git remote add origin https://github.com/YOUR-USERNAME/b2b-cargo-digital-analytics.git
-git push -u origin main
+py -c "import duckdb; con=duckdb.connect(); con.execute(open('sql/cargo_analytics_duckdb.sql', encoding='utf-8-sig').read()); print('SQL EXECUTED SUCCESSFULLY')"
 ```
-Replace `YOUR-USERNAME`. For later changes:
-```powershell
-git add .
-git commit -m "Add GA4 tracking and funnel analysis"
-git push
-```
-Do not commit passwords, tokens, private data or credentials. `config.js` contains only a public GTM container ID placeholder.
 
-## Portfolio evidence
-Capture your own screenshots of the website, GTM tags/triggers, Tag Assistant Preview, GA4 Realtime/DebugView, Python outputs and Power BI dashboard. Only claim live GA4/GTM implementation after configuring and testing your own accounts.
+The analytical CSV outputs are saved in the `outputs/` directory.
 
-## Privacy
-The demo avoids collecting names, emails, phone numbers and raw shipment references. Do not send PII or confidential data to GA4. A real public website needs an appropriate consent/privacy implementation; this learning demo is not a production consent platform.
+## Google Analytics and Google Tag Manager setup
+
+The project includes documentation for configuring optional GA4 and GTM tracking.
+
+1. Create a Google Tag Manager web container.
+2. Configure a GA4 property and web data stream.
+3. Add your GTM container ID to `config.js`.
+4. Configure the relevant tags, triggers and variables in GTM.
+5. Validate events using Tag Assistant Preview and GA4 DebugView.
+
+See:
+
+- [`docs/GTM_SETUP.md`](docs/GTM_SETUP.md)
+- [`docs/GA4_SETUP.md`](docs/GA4_SETUP.md)
+- [`docs/QA_CHECKLIST.md`](docs/QA_CHECKLIST.md)
+
+A live GA4/GTM integration should only be considered implemented after the configuration and event validation have been completed.
+
+## Project status
+
+| Component | Status |
+|---|---|
+| Fictional B2B cargo website | Implemented |
+| Event tracking specification | Documented |
+| Synthetic events, quotes and shipments | Generated |
+| Python analysis | Executed |
+| DuckDB SQL analysis | Executed and validated |
+| Data quality checks | Executed |
+| Looker Studio digital dashboard | In development |
+| Power BI commercial and operational dashboard | In development |
+| Live GA4/GTM integration | Optional; configuration and validation pending |
+
+## Portfolio focus
+
+This project demonstrates practical skills in:
+
+- Digital analytics and event tracking.
+- Customer journey and conversion funnel analysis.
+- Data modelling and relational data validation.
+- Python-based data preparation and analysis.
+- SQL querying and analytical reporting.
+- Commercial KPI analysis.
+- Operational performance and root-cause analysis.
+- Dashboard development and data storytelling.
+
+**Disclaimer:** NorthStar Cargo is an independent fictional portfolio project. It is not affiliated with KLM, Air France or any other airline.
+
