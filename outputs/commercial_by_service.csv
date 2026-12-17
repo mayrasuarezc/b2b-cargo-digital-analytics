@@ -1,0 +1,4 @@
+service_type,quotes,accepted_quotes,quoted_value_eur,acceptance_rate
+priority,71,50,671280.01,0.704225352112676
+standard,70,45,515852.35,0.6428571428571429
+temperature_control,78,53,516366.02,0.6794871794871795

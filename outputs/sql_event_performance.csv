@@ -1,0 +1,9 @@
+event_name,total_events,unique_users,sessions
+page_view,1156,500,1156
+quote_step_complete,672,285,364
+cta_click,535,375,535
+quote_start,364,285,364
+select_service,245,215,245
+quote_submit,219,191,219
+shipment_track,161,146,161
+form_error,13,12,13

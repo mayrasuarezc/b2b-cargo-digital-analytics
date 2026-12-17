@@ -1,0 +1,5 @@
+stage,sessions,conversion_from_previous_stage,abandoned_after_stage,conversion_from_quote_start
+Quote started,364,0.0,0,1.0
+Step 1 completed,364,1.0,0,1.0
+Step 2 completed,308,0.8461538461538461,56,0.8461538461538461
+Quote submitted,219,0.711038961038961,89,0.6016483516483516

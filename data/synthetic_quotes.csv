@@ -1,0 +1,220 @@
+quote_id,session_id,user_id,quote_date,origin_country,destination_country,service_type,cargo_category,weight_kg,weight_band,quoted_revenue_eur,quote_status
+Q-00021,user_0047_session_3,user_0047,2026-11-18,United Kingdom,Peru,temperature_control,perishable,350,100_999kg,2766.12,accepted
+Q-00064,user_0154_session_2,user_0154,2026-11-18,France,Peru,temperature_control,general,750,100_999kg,4216.39,accepted
+Q-00089,user_0194_session_2,user_0194,2026-11-18,Netherlands,Peru,priority,general,350,100_999kg,1530.43,accepted
+Q-00212,user_0476_session_1,user_0476,2026-11-18,Spain,Singapore,temperature_control,general,750,100_999kg,4029.31,accepted
+Q-00078,user_0175_session_1,user_0175,2026-11-19,France,Peru,standard,pharmaceutical,80,under_100kg,358.51,accepted
+Q-00087,user_0192_session_1,user_0192,2026-11-19,Germany,Japan,standard,pharmaceutical,80,under_100kg,566.98,declined
+Q-00129,user_0287_session_3,user_0287,2026-11-19,Germany,Japan,temperature_control,pharmaceutical,80,under_100kg,359.77,accepted
+Q-00205,user_0464_session_1,user_0464,2026-11-19,Spain,Singapore,temperature_control,pharmaceutical,2500,1000kg_plus,12230.19,declined
+Q-00042,user_0103_session_1,user_0103,2026-11-20,Spain,Brazil,standard,pharmaceutical,2500,1000kg_plus,17937.54,declined
+Q-00133,user_0297_session_2,user_0297,2026-11-20,Netherlands,Peru,priority,perishable,350,100_999kg,2534.02,accepted
+Q-00137,user_0302_session_1,user_0302,2026-11-20,Spain,Japan,temperature_control,electronics,80,under_100kg,593.2,accepted
+Q-00145,user_0310_session_2,user_0310,2026-11-20,United Kingdom,Singapore,priority,pharmaceutical,80,under_100kg,280.71,accepted
+Q-00149,user_0316_session_1,user_0316,2026-11-20,Germany,United States,priority,electronics,150,100_999kg,884.14,declined
+Q-00155,user_0333_session_2,user_0333,2026-11-20,France,United States,priority,pharmaceutical,350,100_999kg,1021.96,accepted
+Q-00173,user_0376_session_2,user_0376,2026-11-20,Spain,Japan,priority,general,2500,1000kg_plus,10288.69,accepted
+Q-00177,user_0385_session_1,user_0385,2026-11-20,Spain,Japan,standard,perishable,45,under_100kg,259.28,accepted
+Q-00197,user_0445_session_1,user_0445,2026-11-20,Germany,United States,temperature_control,pharmaceutical,1200,1000kg_plus,3417.04,accepted
+Q-00206,user_0467_session_2,user_0467,2026-11-20,United Kingdom,Brazil,standard,general,2500,1000kg_plus,10932.85,accepted
+Q-00209,user_0473_session_2,user_0473,2026-11-20,Netherlands,Peru,priority,pharmaceutical,2500,1000kg_plus,15617.51,accepted
+Q-00011,user_0025_session_1,user_0025,2026-11-21,Netherlands,United States,standard,perishable,45,under_100kg,240.36,accepted
+Q-00012,user_0026_session_2,user_0026,2026-11-21,United Kingdom,United States,temperature_control,general,1200,1000kg_plus,3496.49,accepted
+Q-00014,user_0032_session_1,user_0032,2026-11-21,United Kingdom,Singapore,standard,perishable,80,under_100kg,486.14,accepted
+Q-00034,user_0089_session_1,user_0089,2026-11-21,United Kingdom,Brazil,standard,perishable,150,100_999kg,479.62,accepted
+Q-00075,user_0169_session_3,user_0169,2026-11-21,France,Singapore,standard,electronics,150,100_999kg,1126.27,accepted
+Q-00079,user_0177_session_1,user_0177,2026-11-21,Germany,Brazil,priority,pharmaceutical,45,under_100kg,365.87,accepted
+Q-00132,user_0294_session_3,user_0294,2026-11-21,France,Singapore,standard,electronics,750,100_999kg,6002.86,accepted
+Q-00164,user_0362_session_1,user_0362,2026-11-21,United Kingdom,Brazil,temperature_control,electronics,750,100_999kg,4542.96,accepted
+Q-00165,user_0363_session_2,user_0363,2026-11-21,Germany,Singapore,standard,general,150,100_999kg,454.04,accepted
+Q-00171,user_0375_session_1,user_0375,2026-11-21,Spain,Japan,temperature_control,general,2500,1000kg_plus,7489.22,accepted
+Q-00185,user_0418_session_1,user_0418,2026-11-21,Spain,Japan,standard,pharmaceutical,5000,1000kg_plus,33393.71,accepted
+Q-00195,user_0438_session_3,user_0438,2026-11-21,Netherlands,Japan,priority,perishable,350,100_999kg,2300.58,accepted
+Q-00106,user_0229_session_1,user_0229,2026-11-22,Germany,United States,temperature_control,general,2500,1000kg_plus,7172.23,accepted
+Q-00122,user_0273_session_3,user_0273,2026-11-22,United Kingdom,Singapore,temperature_control,perishable,5000,1000kg_plus,24172.41,declined
+Q-00128,user_0284_session_3,user_0284,2026-11-22,France,Brazil,temperature_control,perishable,2500,1000kg_plus,13425.48,declined
+Q-00131,user_0293_session_3,user_0293,2026-11-22,United Kingdom,Peru,priority,general,1200,1000kg_plus,9374.97,accepted
+Q-00135,user_0299_session_2,user_0299,2026-11-22,Spain,Peru,priority,pharmaceutical,5000,1000kg_plus,39772.1,accepted
+Q-00140,user_0306_session_1,user_0306,2026-11-22,Netherlands,Japan,priority,general,5000,1000kg_plus,34872.74,accepted
+Q-00201,user_0454_session_1,user_0454,2026-11-22,United Kingdom,Brazil,standard,pharmaceutical,5000,1000kg_plus,25065.51,accepted
+Q-00207,user_0469_session_2,user_0469,2026-11-22,Germany,Brazil,priority,perishable,45,under_100kg,196.59,accepted
+Q-00003,user_0004_session_2,user_0004,2026-11-23,Germany,Brazil,standard,electronics,2500,1000kg_plus,10021.21,accepted
+Q-00032,user_0088_session_1,user_0088,2026-11-23,Spain,Singapore,priority,general,750,100_999kg,2154.56,accepted
+Q-00046,user_0107_session_3,user_0107,2026-11-23,France,Singapore,priority,pharmaceutical,5000,1000kg_plus,22949.01,accepted
+Q-00095,user_0209_session_2,user_0209,2026-11-23,United Kingdom,Singapore,priority,electronics,2500,1000kg_plus,16514.67,accepted
+Q-00110,user_0239_session_1,user_0239,2026-11-23,Germany,Singapore,priority,pharmaceutical,750,100_999kg,5371.98,accepted
+Q-00159,user_0342_session_2,user_0342,2026-11-23,United Kingdom,Japan,temperature_control,pharmaceutical,150,100_999kg,1059.44,accepted
+Q-00161,user_0349_session_2,user_0349,2026-11-23,France,Japan,standard,general,80,under_100kg,400.08,accepted
+Q-00172,user_0375_session_2,user_0375,2026-11-23,France,Japan,standard,electronics,80,under_100kg,286.97,declined
+Q-00178,user_0398_session_1,user_0398,2026-11-23,France,Peru,temperature_control,perishable,1200,1000kg_plus,5094.06,accepted
+Q-00071,user_0162_session_1,user_0162,2026-11-24,France,Brazil,temperature_control,pharmaceutical,80,under_100kg,479.75,declined
+Q-00119,user_0265_session_2,user_0265,2026-11-24,Spain,United States,temperature_control,pharmaceutical,150,100_999kg,710.71,accepted
+Q-00169,user_0371_session_1,user_0371,2026-11-24,France,Brazil,priority,general,2500,1000kg_plus,20795.93,accepted
+Q-00061,user_0147_session_3,user_0147,2026-11-25,United Kingdom,Singapore,temperature_control,pharmaceutical,750,100_999kg,3388.28,accepted
+Q-00115,user_0251_session_1,user_0251,2026-11-25,Spain,Singapore,standard,general,45,under_100kg,302.39,declined
+Q-00118,user_0261_session_2,user_0261,2026-11-25,Germany,Japan,standard,general,150,100_999kg,1155.77,declined
+Q-00125,user_0277_session_1,user_0277,2026-11-25,United Kingdom,Singapore,standard,electronics,2500,1000kg_plus,16323.4,accepted
+Q-00174,user_0378_session_2,user_0378,2026-11-25,United Kingdom,Peru,standard,electronics,80,under_100kg,364.59,declined
+Q-00176,user_0383_session_3,user_0383,2026-11-25,France,Japan,temperature_control,perishable,80,under_100kg,418.41,accepted
+Q-00001,user_0001_session_1,user_0001,2026-11-26,Germany,United States,standard,general,350,100_999kg,2053.61,declined
+Q-00005,user_0007_session_3,user_0007,2026-11-26,Netherlands,Singapore,standard,perishable,750,100_999kg,2470.4,declined
+Q-00007,user_0011_session_1,user_0011,2026-11-26,Netherlands,Japan,temperature_control,pharmaceutical,750,100_999kg,2949.09,accepted
+Q-00047,user_0108_session_2,user_0108,2026-11-26,United Kingdom,Peru,priority,electronics,2500,1000kg_plus,10425.17,declined
+Q-00050,user_0118_session_1,user_0118,2026-11-26,Germany,Peru,temperature_control,perishable,80,under_100kg,512.01,accepted
+Q-00099,user_0219_session_1,user_0219,2026-11-26,France,United States,temperature_control,pharmaceutical,45,under_100kg,268.59,accepted
+Q-00157,user_0338_session_2,user_0338,2026-11-26,Germany,Peru,standard,general,750,100_999kg,2850.03,accepted
+Q-00167,user_0367_session_1,user_0367,2026-11-26,Germany,United States,temperature_control,pharmaceutical,750,100_999kg,5909.57,accepted
+Q-00179,user_0401_session_1,user_0401,2026-11-26,Germany,United States,standard,electronics,5000,1000kg_plus,26554.66,accepted
+Q-00198,user_0447_session_1,user_0447,2026-11-26,Germany,Brazil,priority,pharmaceutical,80,under_100kg,668.45,accepted
+Q-00041,user_0102_session_1,user_0102,2026-11-27,United Kingdom,Japan,standard,pharmaceutical,350,100_999kg,1198.86,declined
+Q-00082,user_0181_session_2,user_0181,2026-11-27,France,Japan,temperature_control,general,80,under_100kg,256.16,accepted
+Q-00092,user_0200_session_1,user_0200,2026-11-27,United Kingdom,United States,standard,perishable,2500,1000kg_plus,9981.45,accepted
+Q-00101,user_0220_session_2,user_0220,2026-11-27,United Kingdom,United States,priority,pharmaceutical,2500,1000kg_plus,14130.87,declined
+Q-00126,user_0279_session_2,user_0279,2026-11-27,Spain,Japan,priority,electronics,2500,1000kg_plus,8640.38,accepted
+Q-00028,user_0076_session_2,user_0076,2026-11-28,Netherlands,Peru,priority,electronics,5000,1000kg_plus,16810.06,declined
+Q-00037,user_0094_session_1,user_0094,2026-11-28,France,Japan,standard,electronics,2500,1000kg_plus,9892.88,accepted
+Q-00056,user_0123_session_3,user_0123,2026-11-28,Spain,Brazil,standard,electronics,1200,1000kg_plus,8562.82,accepted
+Q-00090,user_0195_session_1,user_0195,2026-11-28,Netherlands,Brazil,temperature_control,electronics,150,100_999kg,516.93,accepted
+Q-00029,user_0080_session_2,user_0080,2026-11-29,Netherlands,Peru,temperature_control,pharmaceutical,5000,1000kg_plus,39293.95,accepted
+Q-00036,user_0092_session_1,user_0092,2026-11-29,Germany,Brazil,standard,perishable,350,100_999kg,1812.53,declined
+Q-00076,user_0170_session_2,user_0170,2026-11-29,France,Singapore,priority,electronics,1200,1000kg_plus,7206.02,accepted
+Q-00163,user_0359_session_1,user_0359,2026-11-29,Spain,Singapore,temperature_control,perishable,2500,1000kg_plus,18119.16,declined
+Q-00217,user_0492_session_1,user_0492,2026-11-29,United Kingdom,United States,priority,pharmaceutical,2500,1000kg_plus,17451.51,declined
+Q-00017,user_0042_session_1,user_0042,2026-11-30,France,United States,temperature_control,electronics,350,100_999kg,1362.6,accepted
+Q-00077,user_0172_session_2,user_0172,2026-11-30,United Kingdom,Brazil,standard,electronics,1200,1000kg_plus,9105.47,declined
+Q-00124,user_0274_session_2,user_0274,2026-11-30,Spain,Singapore,priority,pharmaceutical,45,under_100kg,287.48,accepted
+Q-00141,user_0306_session_2,user_0306,2026-11-30,Germany,Brazil,temperature_control,perishable,80,under_100kg,594.96,accepted
+Q-00180,user_0402_session_2,user_0402,2026-11-30,France,United States,temperature_control,electronics,750,100_999kg,2512.82,accepted
+Q-00216,user_0488_session_1,user_0488,2026-11-30,Spain,Peru,temperature_control,electronics,5000,1000kg_plus,32605.85,accepted
+Q-00019,user_0043_session_2,user_0043,2026-12-01,United Kingdom,Japan,priority,perishable,1200,1000kg_plus,4804.51,declined
+Q-00020,user_0045_session_2,user_0045,2026-12-01,Spain,Singapore,temperature_control,electronics,1200,1000kg_plus,3180.18,declined
+Q-00025,user_0067_session_1,user_0067,2026-12-01,Netherlands,Singapore,standard,general,1200,1000kg_plus,5437.54,accepted
+Q-00127,user_0283_session_2,user_0283,2026-12-01,France,Japan,temperature_control,pharmaceutical,2500,1000kg_plus,7451.42,declined
+Q-00146,user_0314_session_1,user_0314,2026-12-01,United Kingdom,Brazil,standard,pharmaceutical,80,under_100kg,267.03,accepted
+Q-00151,user_0318_session_1,user_0318,2026-12-01,Germany,Peru,priority,general,1200,1000kg_plus,3524.96,accepted
+Q-00166,user_0365_session_2,user_0365,2026-12-01,France,United States,temperature_control,pharmaceutical,350,100_999kg,2235.32,accepted
+Q-00022,user_0049_session_1,user_0049,2026-12-02,United Kingdom,Peru,standard,perishable,750,100_999kg,5079.69,accepted
+Q-00051,user_0118_session_2,user_0118,2026-12-02,Germany,Singapore,priority,pharmaceutical,150,100_999kg,598.35,accepted
+Q-00059,user_0138_session_2,user_0138,2026-12-02,France,United States,standard,electronics,5000,1000kg_plus,25328.18,accepted
+Q-00085,user_0188_session_3,user_0188,2026-12-02,France,Singapore,priority,pharmaceutical,750,100_999kg,5869.61,declined
+Q-00156,user_0337_session_2,user_0337,2026-12-02,Germany,Japan,priority,electronics,350,100_999kg,1115.83,declined
+Q-00199,user_0447_session_3,user_0447,2026-12-02,Netherlands,United States,priority,electronics,5000,1000kg_plus,25820.59,accepted
+Q-00202,user_0458_session_2,user_0458,2026-12-02,Netherlands,Singapore,priority,electronics,5000,1000kg_plus,40676.15,accepted
+Q-00203,user_0460_session_1,user_0460,2026-12-02,Spain,United States,temperature_control,perishable,80,under_100kg,332.53,accepted
+Q-00002,user_0003_session_1,user_0003,2026-12-03,Netherlands,Brazil,temperature_control,perishable,350,100_999kg,2953.0,accepted
+Q-00069,user_0161_session_2,user_0161,2026-12-03,Netherlands,Brazil,priority,electronics,150,100_999kg,1108.72,accepted
+Q-00074,user_0168_session_3,user_0168,2026-12-03,United Kingdom,United States,temperature_control,general,80,under_100kg,339.12,declined
+Q-00096,user_0213_session_2,user_0213,2026-12-03,Germany,Japan,priority,perishable,150,100_999kg,1063.08,accepted
+Q-00098,user_0218_session_2,user_0218,2026-12-03,Spain,United States,priority,electronics,5000,1000kg_plus,38981.09,accepted
+Q-00105,user_0227_session_2,user_0227,2026-12-03,Spain,Brazil,temperature_control,perishable,80,under_100kg,251.35,accepted
+Q-00109,user_0236_session_1,user_0236,2026-12-03,Spain,United States,standard,perishable,5000,1000kg_plus,34884.52,declined
+Q-00153,user_0327_session_2,user_0327,2026-12-03,Spain,Singapore,temperature_control,general,150,100_999kg,841.94,accepted
+Q-00213,user_0482_session_2,user_0482,2026-12-03,Netherlands,Singapore,standard,perishable,2500,1000kg_plus,19794.7,accepted
+Q-00016,user_0037_session_1,user_0037,2026-12-04,Germany,United States,standard,perishable,150,100_999kg,742.19,accepted
+Q-00086,user_0189_session_2,user_0189,2026-12-04,Spain,Brazil,standard,general,2500,1000kg_plus,10512.63,accepted
+Q-00108,user_0234_session_1,user_0234,2026-12-04,France,United States,temperature_control,pharmaceutical,750,100_999kg,2635.86,accepted
+Q-00130,user_0292_session_1,user_0292,2026-12-04,Spain,Brazil,standard,pharmaceutical,150,100_999kg,1011.94,accepted
+Q-00175,user_0380_session_1,user_0380,2026-12-04,United Kingdom,United States,temperature_control,perishable,2500,1000kg_plus,13952.32,accepted
+Q-00188,user_0423_session_2,user_0423,2026-12-04,Netherlands,United States,temperature_control,pharmaceutical,350,100_999kg,1350.58,accepted
+Q-00215,user_0487_session_1,user_0487,2026-12-04,Germany,Peru,standard,perishable,750,100_999kg,4818.2,accepted
+Q-00030,user_0081_session_1,user_0081,2026-12-05,Spain,United States,priority,pharmaceutical,45,under_100kg,289.51,declined
+Q-00044,user_0105_session_4,user_0105,2026-12-05,Netherlands,Japan,temperature_control,electronics,150,100_999kg,967.8,declined
+Q-00053,user_0120_session_1,user_0120,2026-12-05,Netherlands,Singapore,standard,perishable,150,100_999kg,945.86,declined
+Q-00055,user_0122_session_1,user_0122,2026-12-05,Netherlands,Brazil,temperature_control,general,350,100_999kg,2678.25,accepted
+Q-00121,user_0272_session_2,user_0272,2026-12-05,France,United States,standard,general,80,under_100kg,285.97,accepted
+Q-00208,user_0471_session_3,user_0471,2026-12-05,Germany,Singapore,temperature_control,pharmaceutical,1200,1000kg_plus,7681.59,accepted
+Q-00023,user_0058_session_3,user_0058,2026-12-06,Spain,United States,temperature_control,general,2500,1000kg_plus,18127.27,declined
+Q-00043,user_0103_session_2,user_0103,2026-12-06,Spain,Japan,standard,general,150,100_999kg,810.81,accepted
+Q-00114,user_0250_session_1,user_0250,2026-12-06,Germany,Japan,priority,general,2500,1000kg_plus,11159.44,accepted
+Q-00117,user_0258_session_2,user_0258,2026-12-06,Germany,Singapore,standard,general,1200,1000kg_plus,9451.04,declined
+Q-00170,user_0373_session_2,user_0373,2026-12-06,Germany,United States,priority,perishable,80,under_100kg,389.38,declined
+Q-00193,user_0433_session_1,user_0433,2026-12-06,Spain,United States,priority,perishable,80,under_100kg,622.35,accepted
+Q-00210,user_0473_session_3,user_0473,2026-12-06,France,Singapore,temperature_control,general,150,100_999kg,1064.45,accepted
+Q-00214,user_0484_session_2,user_0484,2026-12-06,France,Singapore,priority,electronics,150,100_999kg,555.37,accepted
+Q-00066,user_0157_session_1,user_0157,2026-12-07,Germany,United States,priority,electronics,45,under_100kg,180,declined
+Q-00073,user_0165_session_2,user_0165,2026-12-07,Spain,Brazil,standard,pharmaceutical,5000,1000kg_plus,14686.42,declined
+Q-00081,user_0180_session_1,user_0180,2026-12-07,United Kingdom,Singapore,standard,general,350,100_999kg,1630.45,declined
+Q-00112,user_0245_session_2,user_0245,2026-12-07,France,Singapore,temperature_control,electronics,2500,1000kg_plus,16625.1,accepted
+Q-00190,user_0425_session_2,user_0425,2026-12-07,Netherlands,United States,priority,pharmaceutical,5000,1000kg_plus,28871.45,declined
+Q-00015,user_0034_session_2,user_0034,2026-12-08,United Kingdom,Singapore,priority,general,5000,1000kg_plus,40780.29,accepted
+Q-00057,user_0136_session_1,user_0136,2026-12-08,Germany,Peru,priority,general,350,100_999kg,2210.99,declined
+Q-00111,user_0239_session_3,user_0239,2026-12-08,Netherlands,Japan,temperature_control,pharmaceutical,80,under_100kg,549.22,declined
+Q-00189,user_0424_session_2,user_0424,2026-12-08,Netherlands,Peru,standard,pharmaceutical,5000,1000kg_plus,26738.02,accepted
+Q-00018,user_0042_session_2,user_0042,2026-12-09,Germany,Singapore,temperature_control,pharmaceutical,2500,1000kg_plus,10781.83,declined
+Q-00026,user_0071_session_1,user_0071,2026-12-09,Netherlands,Peru,temperature_control,pharmaceutical,1200,1000kg_plus,7356.68,declined
+Q-00039,user_0098_session_1,user_0098,2026-12-09,United Kingdom,Japan,temperature_control,electronics,45,under_100kg,180,accepted
+Q-00045,user_0107_session_2,user_0107,2026-12-09,France,Brazil,temperature_control,perishable,5000,1000kg_plus,32886.66,declined
+Q-00067,user_0160_session_1,user_0160,2026-12-09,Germany,Singapore,temperature_control,electronics,1200,1000kg_plus,8467.1,accepted
+Q-00102,user_0223_session_3,user_0223,2026-12-09,Spain,Singapore,temperature_control,general,750,100_999kg,2944.39,accepted
+Q-00152,user_0320_session_1,user_0320,2026-12-09,Netherlands,Brazil,standard,perishable,750,100_999kg,4668.83,accepted
+Q-00158,user_0342_session_1,user_0342,2026-12-09,United Kingdom,Japan,priority,perishable,45,under_100kg,354.63,accepted
+Q-00160,user_0348_session_2,user_0348,2026-12-09,France,Japan,standard,electronics,750,100_999kg,4274.41,declined
+Q-00162,user_0355_session_3,user_0355,2026-12-09,Spain,Peru,temperature_control,general,1200,1000kg_plus,8299.22,accepted
+Q-00184,user_0410_session_2,user_0410,2026-12-09,United Kingdom,Peru,temperature_control,electronics,750,100_999kg,6082.39,accepted
+Q-00192,user_0429_session_1,user_0429,2026-12-09,Spain,Brazil,standard,general,5000,1000kg_plus,32307.6,accepted
+Q-00204,user_0462_session_2,user_0462,2026-12-09,Spain,Peru,priority,electronics,5000,1000kg_plus,23213.84,accepted
+Q-00024,user_0065_session_3,user_0065,2026-12-10,Spain,Peru,standard,electronics,80,under_100kg,258.49,accepted
+Q-00031,user_0083_session_2,user_0083,2026-12-10,United Kingdom,Singapore,standard,pharmaceutical,750,100_999kg,4075.51,accepted
+Q-00033,user_0088_session_2,user_0088,2026-12-10,France,Japan,standard,electronics,1200,1000kg_plus,6389.96,accepted
+Q-00035,user_0089_session_3,user_0089,2026-12-10,Netherlands,United States,priority,pharmaceutical,80,under_100kg,629.22,declined
+Q-00048,user_0110_session_1,user_0110,2026-12-10,Netherlands,Peru,priority,general,150,100_999kg,724.62,accepted
+Q-00052,user_0119_session_1,user_0119,2026-12-10,Netherlands,Peru,priority,electronics,80,under_100kg,234.09,declined
+Q-00054,user_0120_session_2,user_0120,2026-12-10,France,United States,priority,general,5000,1000kg_plus,32482.39,declined
+Q-00103,user_0225_session_1,user_0225,2026-12-10,France,Peru,priority,pharmaceutical,1200,1000kg_plus,4963.11,accepted
+Q-00104,user_0227_session_1,user_0227,2026-12-10,United Kingdom,Singapore,priority,electronics,150,100_999kg,1084.9,declined
+Q-00120,user_0270_session_2,user_0270,2026-12-10,Netherlands,Japan,temperature_control,pharmaceutical,150,100_999kg,979.89,accepted
+Q-00123,user_0274_session_1,user_0274,2026-12-10,Spain,Japan,temperature_control,electronics,1200,1000kg_plus,3442.25,accepted
+Q-00154,user_0329_session_2,user_0329,2026-12-10,United Kingdom,Peru,temperature_control,pharmaceutical,45,under_100kg,206.09,declined
+Q-00194,user_0437_session_1,user_0437,2026-12-10,Germany,Japan,priority,perishable,750,100_999kg,6173.38,accepted
+Q-00219,user_0495_session_2,user_0495,2026-12-10,Germany,Brazil,priority,general,350,100_999kg,1513.47,declined
+Q-00027,user_0072_session_3,user_0072,2026-12-11,France,Peru,standard,electronics,45,under_100kg,238.7,declined
+Q-00072,user_0165_session_1,user_0165,2026-12-11,France,Singapore,priority,perishable,80,under_100kg,446.65,accepted
+Q-00097,user_0215_session_2,user_0215,2026-12-11,Germany,Japan,priority,pharmaceutical,5000,1000kg_plus,40070.98,declined
+Q-00116,user_0252_session_1,user_0252,2026-12-11,Germany,Singapore,temperature_control,perishable,80,under_100kg,647.48,accepted
+Q-00142,user_0307_session_2,user_0307,2026-12-11,France,Brazil,priority,general,2500,1000kg_plus,10593.86,accepted
+Q-00150,user_0316_session_4,user_0316,2026-12-11,Germany,United States,priority,electronics,2500,1000kg_plus,13248.8,accepted
+Q-00182,user_0406_session_2,user_0406,2026-12-11,Netherlands,Brazil,priority,general,5000,1000kg_plus,28842.01,accepted
+Q-00008,user_0012_session_2,user_0012,2026-12-12,Spain,Brazil,priority,pharmaceutical,45,under_100kg,187.2,accepted
+Q-00013,user_0030_session_1,user_0030,2026-12-12,France,Singapore,standard,perishable,350,100_999kg,2396.63,declined
+Q-00063,user_0152_session_1,user_0152,2026-12-12,Netherlands,Peru,standard,pharmaceutical,750,100_999kg,4524.02,accepted
+Q-00136,user_0299_session_4,user_0299,2026-12-12,Netherlands,Japan,standard,perishable,350,100_999kg,2541.31,declined
+Q-00138,user_0302_session_2,user_0302,2026-12-12,Spain,Singapore,temperature_control,electronics,1200,1000kg_plus,8423.09,accepted
+Q-00139,user_0303_session_1,user_0303,2026-12-12,France,Japan,standard,electronics,45,under_100kg,356.18,accepted
+Q-00143,user_0309_session_1,user_0309,2026-12-12,Germany,Singapore,temperature_control,general,5000,1000kg_plus,38478.61,declined
+Q-00144,user_0310_session_1,user_0310,2026-12-12,United Kingdom,Peru,standard,pharmaceutical,350,100_999kg,2739.08,accepted
+Q-00200,user_0449_session_3,user_0449,2026-12-12,France,Brazil,priority,pharmaceutical,2500,1000kg_plus,10281.21,accepted
+Q-00010,user_0021_session_2,user_0021,2026-12-13,Spain,Singapore,priority,general,150,100_999kg,512.52,accepted
+Q-00187,user_0422_session_1,user_0422,2026-12-13,Spain,Japan,priority,perishable,2500,1000kg_plus,8712.94,accepted
+Q-00006,user_0010_session_2,user_0010,2026-12-14,United Kingdom,United States,temperature_control,pharmaceutical,45,under_100kg,360.73,accepted
+Q-00080,user_0179_session_3,user_0179,2026-12-14,Netherlands,United States,standard,electronics,2500,1000kg_plus,11812.53,accepted
+Q-00088,user_0192_session_2,user_0192,2026-12-14,France,United States,standard,perishable,750,100_999kg,3912.45,declined
+Q-00148,user_0315_session_3,user_0315,2026-12-14,Netherlands,Singapore,temperature_control,pharmaceutical,350,100_999kg,1511.67,declined
+Q-00211,user_0475_session_3,user_0475,2026-12-14,Spain,Japan,temperature_control,pharmaceutical,2500,1000kg_plus,21218.5,declined
+Q-00218,user_0494_session_2,user_0494,2026-12-14,United Kingdom,Singapore,temperature_control,electronics,2500,1000kg_plus,12085.59,declined
+Q-00049,user_0111_session_2,user_0111,2026-12-15,Netherlands,Singapore,standard,pharmaceutical,150,100_999kg,1070.29,accepted
+Q-00058,user_0136_session_2,user_0136,2026-12-15,France,United States,priority,pharmaceutical,80,under_100kg,410.35,accepted
+Q-00060,user_0144_session_2,user_0144,2026-12-15,France,Peru,priority,electronics,1200,1000kg_plus,7647.99,accepted
+Q-00068,user_0160_session_2,user_0160,2026-12-15,France,Japan,standard,electronics,80,under_100kg,257.96,declined
+Q-00083,user_0182_session_1,user_0182,2026-12-15,France,Singapore,priority,pharmaceutical,45,under_100kg,190.07,accepted
+Q-00084,user_0183_session_1,user_0183,2026-12-15,Germany,Brazil,standard,general,5000,1000kg_plus,39443.64,declined
+Q-00091,user_0197_session_1,user_0197,2026-12-15,Spain,Brazil,priority,electronics,45,under_100kg,310.59,declined
+Q-00168,user_0369_session_1,user_0369,2026-12-15,France,United States,standard,general,80,under_100kg,436.57,declined
+Q-00181,user_0405_session_1,user_0405,2026-12-15,France,Japan,temperature_control,perishable,2500,1000kg_plus,9117.39,declined
+Q-00183,user_0410_session_1,user_0410,2026-12-15,Netherlands,United States,priority,general,150,100_999kg,1203.53,accepted
+Q-00186,user_0421_session_2,user_0421,2026-12-15,Germany,United States,standard,general,350,100_999kg,1899.06,accepted
+Q-00191,user_0426_session_2,user_0426,2026-12-15,Germany,Peru,temperature_control,perishable,1200,1000kg_plus,8335.29,declined
+Q-00196,user_0440_session_2,user_0440,2026-12-15,Netherlands,Peru,temperature_control,pharmaceutical,80,under_100kg,488.72,accepted
+Q-00009,user_0018_session_1,user_0018,2026-12-16,France,Japan,temperature_control,pharmaceutical,5000,1000kg_plus,27835.22,declined
+Q-00040,user_0101_session_2,user_0101,2026-12-16,Netherlands,Brazil,temperature_control,pharmaceutical,45,under_100kg,180,accepted
+Q-00065,user_0156_session_1,user_0156,2026-12-16,Netherlands,United States,standard,perishable,1200,1000kg_plus,7477.01,declined
+Q-00113,user_0246_session_2,user_0246,2026-12-16,France,United States,standard,electronics,5000,1000kg_plus,13793.47,accepted
+Q-00134,user_0299_session_1,user_0299,2026-12-16,Germany,Japan,temperature_control,electronics,350,100_999kg,1761.21,accepted
+Q-00004,user_0005_session_2,user_0005,2026-12-17,Spain,Brazil,temperature_control,perishable,150,100_999kg,1233.15,declined
+Q-00062,user_0148_session_1,user_0148,2026-12-17,United Kingdom,Japan,temperature_control,pharmaceutical,150,100_999kg,1272.72,accepted
+Q-00070,user_0161_session_3,user_0161,2026-12-17,Spain,Singapore,priority,perishable,150,100_999kg,1048.58,accepted
+Q-00093,user_0202_session_2,user_0202,2026-12-17,Spain,Brazil,temperature_control,perishable,80,under_100kg,266.44,accepted
+Q-00100,user_0219_session_2,user_0219,2026-12-17,United Kingdom,Brazil,temperature_control,perishable,5000,1000kg_plus,13575.2,declined
+Q-00147,user_0314_session_2,user_0314,2026-12-17,Spain,Singapore,standard,electronics,1200,1000kg_plus,7654.39,accepted
+Q-00038,user_0097_session_1,user_0097,2026-12-18,United Kingdom,Peru,priority,pharmaceutical,750,100_999kg,5131.01,declined
+Q-00094,user_0204_session_1,user_0204,2026-12-18,France,Brazil,standard,electronics,45,under_100kg,258.28,accepted
+Q-00107,user_0231_session_3,user_0231,2026-12-18,Netherlands,United States,temperature_control,general,150,100_999kg,768.06,declined

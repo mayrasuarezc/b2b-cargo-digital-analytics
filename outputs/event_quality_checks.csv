@@ -1,0 +1,5 @@
+check,issue_count
+exact_duplicate_rows,0
+missing_event_name,0
+missing_user_id,0
+missing_session_id,0

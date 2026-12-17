@@ -1,0 +1,15 @@
+check,issue_count
+duplicate_event_rows,0
+missing_event_timestamp,0
+missing_event_name,0
+missing_user_id,0
+missing_session_id,0
+duplicate_quote_ids,0
+duplicate_shipment_ids,0
+shipment_without_quote,0
+shipment_linked_to_unaccepted_quote,0
+invalid_quote_status,0
+invalid_service_type,0
+non_positive_quote_weight,0
+non_positive_shipment_revenue,0
+missing_shipment_on_time,0

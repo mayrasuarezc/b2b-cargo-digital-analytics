@@ -1,0 +1,149 @@
+shipment_id,quote_id,shipment_date,origin_country,destination_country,service_type,cargo_category,weight_kg,revenue_eur,planned_transit_hours,actual_transit_hours,planned_delivery_date,actual_delivery_date,on_time,delay_reason
+S-00013,Q-00021,2026-11-18,United Kingdom,Peru,temperature_control,perishable,350,2766.12,36,44.2,2026-11-19,2026-11-20T15:16:17.261582+00:00,False,capacity_constraint
+S-00039,Q-00064,2026-11-18,France,Peru,temperature_control,general,750,4216.39,36,26.3,2026-11-19,2026-11-19T21:16:17.261582+00:00,True,
+S-00052,Q-00089,2026-11-18,Netherlands,Peru,priority,general,350,1530.43,24,24.3,2026-11-19,2026-11-19T21:21:17.261582+00:00,False,weather
+S-00144,Q-00212,2026-11-18,Spain,Singapore,temperature_control,general,750,4029.31,48,37.2,2026-11-20,2026-11-20T12:54:17.261582+00:00,True,
+S-00046,Q-00078,2026-11-19,France,Peru,standard,pharmaceutical,80,358.51,72,47.0,2026-11-22,2026-11-21T09:10:17.261582+00:00,True,
+S-00078,Q-00129,2026-11-19,Germany,Japan,temperature_control,pharmaceutical,80,359.77,48,43.4,2026-11-21,2026-11-21T03:46:17.261582+00:00,True,
+S-00082,Q-00133,2026-11-20,Netherlands,Peru,priority,perishable,350,2534.02,48,51.0,2026-11-22,2026-11-23T00:22:17.261582+00:00,False,customs
+S-00085,Q-00137,2026-11-20,Spain,Japan,temperature_control,electronics,80,593.2,36,31.5,2026-11-21,2026-11-21T16:50:17.261582+00:00,True,
+S-00092,Q-00145,2026-11-20,United Kingdom,Singapore,priority,pharmaceutical,80,280.71,48,44.6,2026-11-22,2026-11-22T05:45:17.261582+00:00,True,
+S-00099,Q-00155,2026-11-20,France,United States,priority,pharmaceutical,350,1021.96,96,112.5,2026-11-24,2026-11-25T14:50:17.261582+00:00,False,customs
+S-00111,Q-00173,2026-11-20,Spain,Japan,priority,general,2500,10288.69,48,48.1,2026-11-22,2026-11-22T18:44:17.261582+00:00,False,weather
+S-00114,Q-00177,2026-11-20,Spain,Japan,standard,perishable,45,259.28,24,27.5,2026-11-21,2026-11-22T02:52:17.261582+00:00,False,weather
+S-00131,Q-00197,2026-11-20,Germany,United States,temperature_control,pharmaceutical,1200,3417.04,96,114.7,2026-11-24,2026-11-25T00:45:17.261582+00:00,False,weather
+S-00139,Q-00206,2026-11-20,United Kingdom,Brazil,standard,general,2500,10932.85,96,98.3,2026-11-24,2026-11-24T22:04:17.261582+00:00,False,customs
+S-00142,Q-00209,2026-11-20,Netherlands,Peru,priority,pharmaceutical,2500,15617.51,48,36.7,2026-11-22,2026-11-22T01:25:17.261582+00:00,True,
+S-00007,Q-00011,2026-11-21,Netherlands,United States,standard,perishable,45,240.36,36,32.8,2026-11-22,2026-11-22T17:03:17.261582+00:00,True,
+S-00008,Q-00012,2026-11-21,United Kingdom,United States,temperature_control,general,1200,3496.49,24,25.4,2026-11-22,2026-11-22T13:22:17.261582+00:00,False,customs
+S-00009,Q-00014,2026-11-21,United Kingdom,Singapore,standard,perishable,80,486.14,96,74.3,2026-11-25,2026-11-24T08:03:17.261582+00:00,True,
+S-00021,Q-00034,2026-11-21,United Kingdom,Brazil,standard,perishable,150,479.62,96,66.1,2026-11-25,2026-11-24T03:48:17.261582+00:00,True,
+S-00044,Q-00075,2026-11-21,France,Singapore,standard,electronics,150,1126.27,36,41.5,2026-11-22,2026-11-23T11:44:17.261582+00:00,False,weather
+S-00047,Q-00079,2026-11-21,Germany,Brazil,priority,pharmaceutical,45,365.87,72,61.9,2026-11-24,2026-11-24T09:38:17.261582+00:00,True,
+S-00081,Q-00132,2026-11-21,France,Singapore,standard,electronics,750,6002.86,96,92.8,2026-11-25,2026-11-24T23:31:17.261582+00:00,True,
+S-00105,Q-00164,2026-11-21,United Kingdom,Brazil,temperature_control,electronics,750,4542.96,72,72.4,2026-11-24,2026-11-24T20:43:17.261582+00:00,False,handling_delay
+S-00106,Q-00165,2026-11-21,Germany,Singapore,standard,general,150,454.04,24,26.6,2026-11-22,2026-11-23T02:32:17.261582+00:00,False,weather
+S-00110,Q-00171,2026-11-21,Spain,Japan,temperature_control,general,2500,7489.22,96,72.8,2026-11-25,2026-11-24T18:10:17.261582+00:00,True,
+S-00121,Q-00185,2026-11-21,Spain,Japan,standard,pharmaceutical,5000,33393.71,24,29.7,2026-11-22,2026-11-22T14:02:17.261582+00:00,False,weather
+S-00129,Q-00195,2026-11-21,Netherlands,Japan,priority,perishable,350,2300.58,36,30.6,2026-11-22,2026-11-22T14:38:17.261582+00:00,True,
+S-00064,Q-00106,2026-11-22,Germany,United States,temperature_control,general,2500,7172.23,36,30.2,2026-11-23,2026-11-23T18:04:17.261582+00:00,True,
+S-00080,Q-00131,2026-11-22,United Kingdom,Peru,priority,general,1200,9374.97,96,98.0,2026-11-26,2026-11-26T22:33:17.261582+00:00,False,customs
+S-00084,Q-00135,2026-11-22,Spain,Peru,priority,pharmaceutical,5000,39772.1,96,120.9,2026-11-26,2026-11-27T09:47:17.261582+00:00,False,customs
+S-00088,Q-00140,2026-11-22,Netherlands,Japan,priority,general,5000,34872.74,96,96.1,2026-11-26,2026-11-26T16:23:17.261582+00:00,False,capacity_constraint
+S-00135,Q-00201,2026-11-22,United Kingdom,Brazil,standard,pharmaceutical,5000,25065.51,36,40.9,2026-11-23,2026-11-24T08:23:17.261582+00:00,False,customs
+S-00140,Q-00207,2026-11-22,Germany,Brazil,priority,perishable,45,196.59,36,32.2,2026-11-23,2026-11-23T18:36:17.261582+00:00,True,
+S-00002,Q-00003,2026-11-23,Germany,Brazil,standard,electronics,2500,10021.21,24,28.1,2026-11-24,2026-11-24T13:51:17.261582+00:00,False,weather
+S-00019,Q-00032,2026-11-23,Spain,Singapore,priority,general,750,2154.56,48,55.7,2026-11-25,2026-11-26T05:26:17.261582+00:00,False,handling_delay
+S-00026,Q-00046,2026-11-23,France,Singapore,priority,pharmaceutical,5000,22949.01,72,67.8,2026-11-26,2026-11-26T00:03:17.261582+00:00,True,
+S-00057,Q-00095,2026-11-23,United Kingdom,Singapore,priority,electronics,2500,16514.67,48,51.3,2026-11-25,2026-11-26T03:04:17.261582+00:00,False,handling_delay
+S-00066,Q-00110,2026-11-23,Germany,Singapore,priority,pharmaceutical,750,5371.98,48,39.4,2026-11-25,2026-11-25T12:22:17.261582+00:00,True,
+S-00102,Q-00159,2026-11-23,United Kingdom,Japan,temperature_control,pharmaceutical,150,1059.44,72,58.2,2026-11-26,2026-11-25T14:57:17.261582+00:00,True,
+S-00103,Q-00161,2026-11-23,France,Japan,standard,general,80,400.08,72,79.5,2026-11-26,2026-11-26T09:31:17.261582+00:00,False,capacity_constraint
+S-00115,Q-00178,2026-11-23,France,Peru,temperature_control,perishable,1200,5094.06,72,91.8,2026-11-26,2026-11-27T10:31:17.261582+00:00,False,customs
+S-00071,Q-00119,2026-11-24,Spain,United States,temperature_control,pharmaceutical,150,710.71,48,53.5,2026-11-26,2026-11-26T16:04:17.261582+00:00,False,capacity_constraint
+S-00109,Q-00169,2026-11-24,France,Brazil,priority,general,2500,20795.93,36,42.6,2026-11-25,2026-11-26T09:49:17.261582+00:00,False,weather
+S-00036,Q-00061,2026-11-25,United Kingdom,Singapore,temperature_control,pharmaceutical,750,3388.28,48,45.4,2026-11-27,2026-11-27T04:57:17.261582+00:00,True,
+S-00076,Q-00125,2026-11-25,United Kingdom,Singapore,standard,electronics,2500,16323.4,24,23.3,2026-11-26,2026-11-26T04:22:17.261582+00:00,True,
+S-00113,Q-00176,2026-11-25,France,Japan,temperature_control,perishable,80,418.41,72,85.5,2026-11-28,2026-11-29T01:15:17.261582+00:00,False,weather
+S-00004,Q-00007,2026-11-26,Netherlands,Japan,temperature_control,pharmaceutical,750,2949.09,48,48.7,2026-11-28,2026-11-28T06:03:17.261582+00:00,False,customs
+S-00029,Q-00050,2026-11-26,Germany,Peru,temperature_control,perishable,80,512.01,36,34.8,2026-11-27,2026-11-27T16:07:17.261582+00:00,True,
+S-00060,Q-00099,2026-11-26,France,United States,temperature_control,pharmaceutical,45,268.59,48,42.3,2026-11-28,2026-11-28T04:49:17.261582+00:00,True,
+S-00100,Q-00157,2026-11-26,Germany,Peru,standard,general,750,2850.03,96,99.8,2026-11-30,2026-12-01T02:12:17.261582+00:00,False,capacity_constraint
+S-00108,Q-00167,2026-11-26,Germany,United States,temperature_control,pharmaceutical,750,5909.57,72,77.4,2026-11-29,2026-11-29T10:44:17.261582+00:00,False,capacity_constraint
+S-00116,Q-00179,2026-11-26,Germany,United States,standard,electronics,5000,26554.66,72,78.7,2026-11-29,2026-11-29T22:48:17.261582+00:00,False,weather
+S-00132,Q-00198,2026-11-26,Germany,Brazil,priority,pharmaceutical,80,668.45,96,99.9,2026-11-30,2026-11-30T14:05:17.261582+00:00,False,capacity_constraint
+S-00049,Q-00082,2026-11-27,France,Japan,temperature_control,general,80,256.16,48,59.5,2026-11-29,2026-11-29T12:22:17.261582+00:00,False,handling_delay
+S-00054,Q-00092,2026-11-27,United Kingdom,United States,standard,perishable,2500,9981.45,36,50.0,2026-11-28,2026-11-29T11:16:17.261582+00:00,False,customs
+S-00077,Q-00126,2026-11-27,Spain,Japan,priority,electronics,2500,8640.38,48,51.0,2026-11-29,2026-11-29T17:52:17.261582+00:00,False,capacity_constraint
+S-00022,Q-00037,2026-11-28,France,Japan,standard,electronics,2500,9892.88,24,25.3,2026-11-29,2026-11-29T06:43:17.261582+00:00,False,customs
+S-00032,Q-00056,2026-11-28,Spain,Brazil,standard,electronics,1200,8562.82,96,101.5,2026-12-02,2026-12-02T08:04:17.261582+00:00,False,capacity_constraint
+S-00053,Q-00090,2026-11-28,Netherlands,Brazil,temperature_control,electronics,150,516.93,96,77.5,2026-12-02,2026-12-01T22:54:17.261582+00:00,True,
+S-00017,Q-00029,2026-11-29,Netherlands,Peru,temperature_control,pharmaceutical,5000,39293.95,96,92.5,2026-12-03,2026-12-03T07:07:17.261582+00:00,True,
+S-00045,Q-00076,2026-11-29,France,Singapore,priority,electronics,1200,7206.02,48,56.3,2026-12-01,2026-12-01T12:40:17.261582+00:00,False,capacity_constraint
+S-00012,Q-00017,2026-11-30,France,United States,temperature_control,electronics,350,1362.6,72,75.5,2026-12-03,2026-12-03T09:53:17.261582+00:00,False,handling_delay
+S-00075,Q-00124,2026-11-30,Spain,Singapore,priority,pharmaceutical,45,287.48,24,26.0,2026-12-01,2026-12-01T18:51:17.261582+00:00,False,capacity_constraint
+S-00089,Q-00141,2026-11-30,Germany,Brazil,temperature_control,perishable,80,594.96,24,27.2,2026-12-01,2026-12-01T05:44:17.261582+00:00,False,customs
+S-00117,Q-00180,2026-11-30,France,United States,temperature_control,electronics,750,2512.82,24,22.9,2026-12-01,2026-12-01T18:07:17.261582+00:00,True,
+S-00148,Q-00216,2026-11-30,Spain,Peru,temperature_control,electronics,5000,32605.85,24,30.1,2026-12-01,2026-12-01T21:06:17.261582+00:00,False,handling_delay
+S-00016,Q-00025,2026-12-01,Netherlands,Singapore,standard,general,1200,5437.54,72,75.6,2026-12-04,2026-12-04T11:52:17.261582+00:00,False,customs
+S-00093,Q-00146,2026-12-01,United Kingdom,Brazil,standard,pharmaceutical,80,267.03,48,53.3,2026-12-03,2026-12-03T10:25:17.261582+00:00,False,handling_delay
+S-00096,Q-00151,2026-12-01,Germany,Peru,priority,general,1200,3524.96,72,68.7,2026-12-04,2026-12-04T14:33:17.261582+00:00,True,
+S-00107,Q-00166,2026-12-01,France,United States,temperature_control,pharmaceutical,350,2235.32,36,34.2,2026-12-02,2026-12-02T17:31:17.261582+00:00,True,
+S-00014,Q-00022,2026-12-02,United Kingdom,Peru,standard,perishable,750,5079.69,96,97.4,2026-12-06,2026-12-06T15:44:17.261582+00:00,False,handling_delay
+S-00030,Q-00051,2026-12-02,Germany,Singapore,priority,pharmaceutical,150,598.35,96,92.5,2026-12-06,2026-12-06T09:27:17.261582+00:00,True,
+S-00034,Q-00059,2026-12-02,France,United States,standard,electronics,5000,25328.18,96,87.0,2026-12-06,2026-12-06T06:49:17.261582+00:00,True,
+S-00133,Q-00199,2026-12-02,Netherlands,United States,priority,electronics,5000,25820.59,72,79.1,2026-12-05,2026-12-06T03:21:17.261582+00:00,False,weather
+S-00136,Q-00202,2026-12-02,Netherlands,Singapore,priority,electronics,5000,40676.15,96,93.7,2026-12-06,2026-12-06T07:13:17.261582+00:00,True,
+S-00137,Q-00203,2026-12-02,Spain,United States,temperature_control,perishable,80,332.53,96,96.0,2026-12-06,2026-12-06T08:30:17.261582+00:00,True,
+S-00001,Q-00002,2026-12-03,Netherlands,Brazil,temperature_control,perishable,350,2953.0,96,101.5,2026-12-07,2026-12-07T19:37:17.261582+00:00,False,weather
+S-00041,Q-00069,2026-12-03,Netherlands,Brazil,priority,electronics,150,1108.72,96,88.2,2026-12-07,2026-12-07T00:08:17.261582+00:00,True,
+S-00058,Q-00096,2026-12-03,Germany,Japan,priority,perishable,150,1063.08,48,70.6,2026-12-05,2026-12-06T20:22:17.261582+00:00,False,customs
+S-00059,Q-00098,2026-12-03,Spain,United States,priority,electronics,5000,38981.09,96,89.8,2026-12-07,2026-12-06T20:42:17.261582+00:00,True,
+S-00063,Q-00105,2026-12-03,Spain,Brazil,temperature_control,perishable,80,251.35,24,26.0,2026-12-04,2026-12-04T10:15:17.261582+00:00,False,customs
+S-00098,Q-00153,2026-12-03,Spain,Singapore,temperature_control,general,150,841.94,24,23.4,2026-12-04,2026-12-04T00:03:17.261582+00:00,True,
+S-00145,Q-00213,2026-12-03,Netherlands,Singapore,standard,perishable,2500,19794.7,48,46.5,2026-12-05,2026-12-05T10:04:17.261582+00:00,True,
+S-00011,Q-00016,2026-12-04,Germany,United States,standard,perishable,150,742.19,24,22.9,2026-12-05,2026-12-05T12:36:17.261582+00:00,True,
+S-00051,Q-00086,2026-12-04,Spain,Brazil,standard,general,2500,10512.63,36,33.6,2026-12-05,2026-12-05T19:53:17.261582+00:00,True,
+S-00065,Q-00108,2026-12-04,France,United States,temperature_control,pharmaceutical,750,2635.86,48,53.3,2026-12-06,2026-12-06T17:18:17.261582+00:00,False,handling_delay
+S-00079,Q-00130,2026-12-04,Spain,Brazil,standard,pharmaceutical,150,1011.94,48,48.8,2026-12-06,2026-12-06T15:08:17.261582+00:00,False,weather
+S-00112,Q-00175,2026-12-04,United Kingdom,United States,temperature_control,perishable,2500,13952.32,72,65.7,2026-12-07,2026-12-07T11:06:17.261582+00:00,True,
+S-00124,Q-00188,2026-12-04,Netherlands,United States,temperature_control,pharmaceutical,350,1350.58,72,68.9,2026-12-07,2026-12-07T06:35:17.261582+00:00,True,
+S-00147,Q-00215,2026-12-04,Germany,Peru,standard,perishable,750,4818.2,48,45.1,2026-12-06,2026-12-06T14:59:17.261582+00:00,True,
+S-00031,Q-00055,2026-12-05,Netherlands,Brazil,temperature_control,general,350,2678.25,24,21.0,2026-12-06,2026-12-06T01:17:17.261582+00:00,True,
+S-00073,Q-00121,2026-12-05,France,United States,standard,general,80,285.97,48,55.6,2026-12-07,2026-12-07T08:59:17.261582+00:00,False,weather
+S-00141,Q-00208,2026-12-05,Germany,Singapore,temperature_control,pharmaceutical,1200,7681.59,96,87.9,2026-12-09,2026-12-09T00:16:17.261582+00:00,True,
+S-00025,Q-00043,2026-12-06,Spain,Japan,standard,general,150,810.81,48,61.0,2026-12-08,2026-12-08T13:50:17.261582+00:00,False,customs
+S-00069,Q-00114,2026-12-06,Germany,Japan,priority,general,2500,11159.44,96,131.0,2026-12-10,2026-12-11T11:19:17.261582+00:00,False,weather
+S-00127,Q-00193,2026-12-06,Spain,United States,priority,perishable,80,622.35,36,38.9,2026-12-07,2026-12-08T07:39:17.261582+00:00,False,customs
+S-00143,Q-00210,2026-12-06,France,Singapore,temperature_control,general,150,1064.45,96,67.2,2026-12-10,2026-12-09T06:07:17.261582+00:00,True,
+S-00146,Q-00214,2026-12-06,France,Singapore,priority,electronics,150,555.37,48,57.5,2026-12-08,2026-12-09T06:52:17.261582+00:00,False,weather
+S-00067,Q-00112,2026-12-07,France,Singapore,temperature_control,electronics,2500,16625.1,72,70.4,2026-12-10,2026-12-10T01:04:17.261582+00:00,True,
+S-00010,Q-00015,2026-12-08,United Kingdom,Singapore,priority,general,5000,40780.29,72,91.4,2026-12-11,2026-12-12T17:36:17.261582+00:00,False,customs
+S-00125,Q-00189,2026-12-08,Netherlands,Peru,standard,pharmaceutical,5000,26738.02,36,48.8,2026-12-09,2026-12-10T09:49:17.261582+00:00,False,capacity_constraint
+S-00023,Q-00039,2026-12-09,United Kingdom,Japan,temperature_control,electronics,45,180,48,43.3,2026-12-11,2026-12-10T19:36:17.261582+00:00,True,
+S-00040,Q-00067,2026-12-09,Germany,Singapore,temperature_control,electronics,1200,8467.1,48,57.5,2026-12-11,2026-12-12T00:13:17.261582+00:00,False,handling_delay
+S-00061,Q-00102,2026-12-09,Spain,Singapore,temperature_control,general,750,2944.39,48,50.8,2026-12-11,2026-12-11T13:55:17.261582+00:00,False,weather
+S-00097,Q-00152,2026-12-09,Netherlands,Brazil,standard,perishable,750,4668.83,36,37.7,2026-12-10,2026-12-11T07:25:17.261582+00:00,False,handling_delay
+S-00101,Q-00158,2026-12-09,United Kingdom,Japan,priority,perishable,45,354.63,72,74.9,2026-12-12,2026-12-12T18:28:17.261582+00:00,False,weather
+S-00104,Q-00162,2026-12-09,Spain,Peru,temperature_control,general,1200,8299.22,96,112.0,2026-12-13,2026-12-14T12:56:17.261582+00:00,False,customs
+S-00120,Q-00184,2026-12-09,United Kingdom,Peru,temperature_control,electronics,750,6082.39,96,102.8,2026-12-13,2026-12-13T20:51:17.261582+00:00,False,weather
+S-00126,Q-00192,2026-12-09,Spain,Brazil,standard,general,5000,32307.6,48,46.9,2026-12-11,2026-12-11T21:27:17.261582+00:00,True,
+S-00138,Q-00204,2026-12-09,Spain,Peru,priority,electronics,5000,23213.84,24,23.4,2026-12-10,2026-12-10T10:53:17.261582+00:00,True,
+S-00015,Q-00024,2026-12-10,Spain,Peru,standard,electronics,80,258.49,96,91.7,2026-12-14,2026-12-14T17:44:17.261582+00:00,True,
+S-00018,Q-00031,2026-12-10,United Kingdom,Singapore,standard,pharmaceutical,750,4075.51,96,112.8,2026-12-14,2026-12-15T06:53:17.261582+00:00,False,handling_delay
+S-00020,Q-00033,2026-12-10,France,Japan,standard,electronics,1200,6389.96,36,44.5,2026-12-11,2026-12-12T17:24:17.261582+00:00,False,capacity_constraint
+S-00027,Q-00048,2026-12-10,Netherlands,Peru,priority,general,150,724.62,96,91.5,2026-12-14,2026-12-14T11:35:17.261582+00:00,True,
+S-00062,Q-00103,2026-12-10,France,Peru,priority,pharmaceutical,1200,4963.11,24,27.9,2026-12-11,2026-12-11T20:27:17.261582+00:00,False,weather
+S-00072,Q-00120,2026-12-10,Netherlands,Japan,temperature_control,pharmaceutical,150,979.89,96,94.5,2026-12-14,2026-12-14T05:58:17.261582+00:00,True,
+S-00074,Q-00123,2026-12-10,Spain,Japan,temperature_control,electronics,1200,3442.25,36,43.7,2026-12-11,2026-12-12T06:32:17.261582+00:00,False,handling_delay
+S-00128,Q-00194,2026-12-10,Germany,Japan,priority,perishable,750,6173.38,96,115.6,2026-12-14,2026-12-15T17:07:17.261582+00:00,False,customs
+S-00043,Q-00072,2026-12-11,France,Singapore,priority,perishable,80,446.65,72,72.5,2026-12-14,2026-12-14T16:25:17.261582+00:00,False,capacity_constraint
+S-00070,Q-00116,2026-12-11,Germany,Singapore,temperature_control,perishable,80,647.48,48,43.8,2026-12-13,2026-12-13T09:02:17.261582+00:00,True,
+S-00090,Q-00142,2026-12-11,France,Brazil,priority,general,2500,10593.86,24,27.9,2026-12-12,2026-12-12T14:03:17.261582+00:00,False,handling_delay
+S-00095,Q-00150,2026-12-11,Germany,United States,priority,electronics,2500,13248.8,24,26.8,2026-12-12,2026-12-12T17:36:17.261582+00:00,False,handling_delay
+S-00118,Q-00182,2026-12-11,Netherlands,Brazil,priority,general,5000,28842.01,96,122.0,2026-12-15,2026-12-16T15:13:17.261582+00:00,False,weather
+S-00005,Q-00008,2026-12-12,Spain,Brazil,priority,pharmaceutical,45,187.2,36,34.2,2026-12-13,2026-12-13T20:35:17.261582+00:00,True,
+S-00038,Q-00063,2026-12-12,Netherlands,Peru,standard,pharmaceutical,750,4524.02,24,28.3,2026-12-13,2026-12-13T08:32:17.261582+00:00,False,handling_delay
+S-00086,Q-00138,2026-12-12,Spain,Singapore,temperature_control,electronics,1200,8423.09,36,39.3,2026-12-13,2026-12-14T08:47:17.261582+00:00,False,capacity_constraint
+S-00087,Q-00139,2026-12-12,France,Japan,standard,electronics,45,356.18,96,114.7,2026-12-16,2026-12-17T12:41:17.261582+00:00,False,handling_delay
+S-00091,Q-00144,2026-12-12,United Kingdom,Peru,standard,pharmaceutical,350,2739.08,96,86.7,2026-12-16,2026-12-16T09:32:17.261582+00:00,True,
+S-00134,Q-00200,2026-12-12,France,Brazil,priority,pharmaceutical,2500,10281.21,96,113.8,2026-12-16,2026-12-16T18:10:17.261582+00:00,False,weather
+S-00006,Q-00010,2026-12-13,Spain,Singapore,priority,general,150,512.52,72,67.3,2026-12-16,2026-12-16T05:03:17.261582+00:00,True,
+S-00123,Q-00187,2026-12-13,Spain,Japan,priority,perishable,2500,8712.94,96,93.7,2026-12-17,2026-12-17T00:41:17.261582+00:00,True,
+S-00003,Q-00006,2026-12-14,United Kingdom,United States,temperature_control,pharmaceutical,45,360.73,24,26.2,2026-12-15,2026-12-15T13:08:17.261582+00:00,False,capacity_constraint
+S-00048,Q-00080,2026-12-14,Netherlands,United States,standard,electronics,2500,11812.53,72,91.0,2026-12-17,2026-12-17T23:05:17.261582+00:00,False,customs
+S-00028,Q-00049,2026-12-15,Netherlands,Singapore,standard,pharmaceutical,150,1070.29,96,105.5,2026-12-19,2026-12-19T17:15:17.261582+00:00,False,weather
+S-00033,Q-00058,2026-12-15,France,United States,priority,pharmaceutical,80,410.35,36,42.1,2026-12-16,2026-12-17T10:02:17.261582+00:00,False,customs
+S-00035,Q-00060,2026-12-15,France,Peru,priority,electronics,1200,7647.99,36,42.1,2026-12-16,2026-12-16T20:39:17.261582+00:00,False,customs
+S-00050,Q-00083,2026-12-15,France,Singapore,priority,pharmaceutical,45,190.07,48,39.6,2026-12-17,2026-12-17T09:20:17.261582+00:00,True,
+S-00119,Q-00183,2026-12-15,Netherlands,United States,priority,general,150,1203.53,72,92.7,2026-12-18,2026-12-19T10:54:17.261582+00:00,False,customs
+S-00122,Q-00186,2026-12-15,Germany,United States,standard,general,350,1899.06,96,68.7,2026-12-19,2026-12-17T21:38:17.261582+00:00,True,
+S-00130,Q-00196,2026-12-15,Netherlands,Peru,temperature_control,pharmaceutical,80,488.72,36,39.9,2026-12-16,2026-12-17T13:59:17.261582+00:00,False,handling_delay
+S-00024,Q-00040,2026-12-16,Netherlands,Brazil,temperature_control,pharmaceutical,45,180,96,96.1,2026-12-20,2026-12-20T06:03:17.261582+00:00,False,customs
+S-00068,Q-00113,2026-12-16,France,United States,standard,electronics,5000,13793.47,48,47.3,2026-12-18,2026-12-18T10:04:17.261582+00:00,True,
+S-00083,Q-00134,2026-12-16,Germany,Japan,temperature_control,electronics,350,1761.21,24,24.1,2026-12-17,2026-12-17T09:07:17.261582+00:00,False,customs
+S-00037,Q-00062,2026-12-17,United Kingdom,Japan,temperature_control,pharmaceutical,150,1272.72,72,58.6,2026-12-20,2026-12-20T00:09:17.261582+00:00,True,
+S-00042,Q-00070,2026-12-17,Spain,Singapore,priority,perishable,150,1048.58,96,90.5,2026-12-21,2026-12-21T00:10:17.261582+00:00,True,
+S-00055,Q-00093,2026-12-17,Spain,Brazil,temperature_control,perishable,80,266.44,96,98.9,2026-12-21,2026-12-21T05:08:17.261582+00:00,False,handling_delay
+S-00094,Q-00147,2026-12-17,Spain,Singapore,standard,electronics,1200,7654.39,72,68.7,2026-12-20,2026-12-20T11:17:17.261582+00:00,True,
+S-00056,Q-00094,2026-12-18,France,Brazil,standard,electronics,45,258.28,96,110.7,2026-12-22,2026-12-22T18:18:17.261582+00:00,False,capacity_constraint

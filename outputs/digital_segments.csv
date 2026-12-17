@@ -1,0 +1,16 @@
+traffic_source,device_category,events,users,sessions
+direct,desktop,401,61,142
+direct,mobile,195,28,60
+direct,tablet,40,7,15
+email,desktop,371,59,137
+email,mobile,262,39,91
+email,tablet,55,10,22
+organic_search,desktop,399,59,136
+organic_search,mobile,314,44,99
+organic_search,tablet,30,5,13
+paid_search,desktop,385,54,130
+paid_search,mobile,196,30,67
+paid_search,tablet,13,2,4
+referral,desktop,484,68,162
+referral,mobile,196,30,70
+referral,tablet,24,4,8

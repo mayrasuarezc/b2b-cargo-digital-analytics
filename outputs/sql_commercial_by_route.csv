@@ -1,0 +1,26 @@
+origin_country,destination_country,quotes,accepted_quotes,quoted_value_eur,acceptance_rate_pct
+United Kingdom,Singapore,11,7,120822.35,63.64
+Netherlands,Peru,11,8,115852.12,72.73
+Spain,Peru,5,5,104149.5,100.0
+Spain,Japan,10,9,94848.98,90.0
+Spain,United States,7,4,93947.98,57.14
+France,Brazil,7,4,88721.17,57.14
+Spain,Brazil,11,7,87267.68,63.64
+France,United States,13,10,86686.53,76.92
+Germany,Singapore,9,6,81932.02,66.67
+Netherlands,United States,9,5,78173.33,55.56
+Netherlands,Singapore,7,4,71906.61,57.14
+France,Japan,12,6,66937.04,50.0
+France,Singapore,11,9,64432.04,81.82
+United Kingdom,Brazil,7,5,63968.64,71.43
+Germany,Japan,9,5,63426.44,55.56
+Germany,United States,11,7,62450.68,63.64
+Spain,Singapore,13,9,61728.18,69.23
+United Kingdom,United States,7,4,59712.49,57.14
+Germany,Brazil,8,5,54616.72,62.5
+Netherlands,Japan,7,4,45160.63,57.14
+United Kingdom,Peru,9,5,42169.11,55.56
+Netherlands,Brazil,7,7,40947.74,100.0
+France,Peru,6,5,22518.76,83.33
+Germany,Peru,6,4,22251.48,66.67
+United Kingdom,Japan,6,4,8870.16,66.67

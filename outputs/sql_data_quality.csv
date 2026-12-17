@@ -1,0 +1,5 @@
+check_name,issue_count
+duplicate_quote_ids,0
+duplicate_shipment_ids,0
+shipments_without_quote,0
+shipments_linked_to_unaccepted_quote,0

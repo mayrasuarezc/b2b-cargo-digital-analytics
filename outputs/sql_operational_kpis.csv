@@ -1,0 +1,2 @@
+total_shipments,on_time_shipments,delayed_shipments,on_time_delivery_pct,avg_actual_transit_hours,avg_planned_transit_hours,shipment_revenue_eur
+148,62,86,41.89,62.22,60.65,1074344.68
