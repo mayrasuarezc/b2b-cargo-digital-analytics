@@ -56,6 +56,8 @@ The project is designed around analytics challenges relevant to the air-cargo in
 ```
 
 GA4 and GTM require configuration with personal Google accounts. The synthetic datasets can be analysed independently without a live GA4 connection.
+<img width="1221" height="684" alt="image" src="https://github.com/user-attachments/assets/f1c5cc99-4128-4f1b-924c-6fb7e49772e3" />
+
 
 ## Datasets
 
@@ -181,6 +183,9 @@ The current validation results include:
 - No non-positive quotation weights or values.
 
 Python and DuckDB analysis outputs are generated in the `outputs/` directory.
+
+
+<img width="425" height="320" alt="image" src="https://github.com/user-attachments/assets/3d862ba6-b6b1-42cd-990a-e844ce30e09b" />
 
 ## Technology stack
 
