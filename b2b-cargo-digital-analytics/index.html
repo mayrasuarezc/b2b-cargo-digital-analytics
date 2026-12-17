@@ -1,0 +1,31 @@
+<!doctype html>
+<html lang="en"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>NorthStar Cargo | B2B Air Freight</title>
+<meta name="description" content="Fictional B2B cargo website for a digital analytics portfolio project.">
+<link rel="stylesheet" href="styles.css"><script src="config.js"></script>
+<script>
+window.dataLayer=window.dataLayer||[];
+window.dataLayer.push({event:"demo_site_initialized",page_type:"home",site_environment:"portfolio_demo"});
+(function(w,d,s,l,i){if(!i)return;w[l]=w[l]||[];w[l].push({'gtm.start':new Date().getTime(),event:'gtm.js'});var f=d.getElementsByTagName(s)[0],j=d.createElement(s),dl=l!=='dataLayer'?'&l='+l:'';j.async=true;j.src='https://www.googletagmanager.com/gtm.js?id='+i+dl;f.parentNode.insertBefore(j,f);})(window,document,'script','dataLayer',(window.CARGO_ANALYTICS_CONFIG||{}).GTM_ID);
+</script></head><body>
+<header><a class="brand" href="#"><b>N</b> NorthStar Cargo</a><nav><a href="#services">Services</a><a href="#tracking">Track shipment</a><a href="#quote">Get a quote</a></nav><button id="loginButton" class="outline">Log in</button></header>
+<main>
+<section class="hero"><div><small>AIR FREIGHT · GLOBAL CONNECTIONS</small><h1>Move your business <span>forward.</span></h1><p>A fictional digital cargo experience to explore freight services, request quotes and track shipments.</p><a class="btn" id="heroQuoteButton" href="#quote">Request a quote</a> <a id="heroTrackButton" href="#tracking">Track a shipment →</a><p class="hint">Portfolio demonstration · No real shipments</p></div>
+<div class="panel"><small>NETWORK STATUS · DEMO</small><div class="route"><div><small>ORIGIN</small><h2>AMS</h2>Amsterdam</div><strong>✈ ─────→</strong><div><small>DESTINATION</small><h2>JFK</h2>New York</div></div><hr><p>24/7 digital access · Global network concept · Fast quote request</p></div></section>
+<section id="services"><small>OUR SERVICES</small><h2>Freight solutions for every business</h2><div class="cards">
+<article><h3>✈ Air freight</h3><p>Priority and standard air cargo solutions.</p><button class="service-link" data-service="air_freight">Explore service →</button></article>
+<article><h3>❄ Temperature control</h3><p>Special handling for sensitive cargo.</p><button class="service-link" data-service="temperature_control">Explore service →</button></article>
+<article><h3>◈ Special cargo</h3><p>Tailored handling for complex shipments.</p><button class="service-link" data-service="special_cargo">Explore service →</button></article></div></section>
+<section id="tracking" class="split"><div><small>SHIPMENT VISIBILITY</small><h2>Know where your cargo is.</h2><p>Enter any fictional reference to simulate tracking.</p></div>
+<form id="trackingForm"><label>Shipment reference<input id="trackingReference" placeholder="e.g. NSC-20481" required></label><button class="btn">Track shipment</button><p class="hint">No real shipment data is queried.</p><output id="trackingResult"></output></form></section>
+<section id="quote"><small>START A SHIPMENT</small><h2>Request a cargo quote</h2><p>Complete both steps to simulate a B2B quote request.</p>
+<form id="quoteForm"><p id="stepLabel">STEP 1 OF 2</p><div class="progress"><i id="progressBar"></i></div>
+<div id="quoteStep1"><label>Origin country<select id="origin" required><option value="">Select</option><option>Netherlands</option><option>France</option><option>Spain</option><option>Germany</option><option>United Kingdom</option></select></label>
+<label>Destination country<select id="destination" required><option value="">Select</option><option>United States</option><option>Peru</option><option>Singapore</option><option>Japan</option><option>Brazil</option></select></label>
+<label>Service type<select id="serviceType" required><option value="">Select</option><option value="standard">Standard</option><option value="priority">Priority</option><option value="temperature_control">Temperature controlled</option></select></label><button type="button" class="btn" id="continueQuote">Continue</button></div>
+<div id="quoteStep2" hidden><label>Weight (kg)<input id="weight" type="number" min="1" max="30000" required></label>
+<label>Cargo category<select id="cargoType" required><option value="">Select</option><option value="general">General</option><option value="perishable">Perishable</option><option value="pharmaceutical">Pharmaceutical</option><option value="electronics">Electronics</option></select></label>
+<button type="button" class="outline" id="backQuote">Back</button> <button class="btn">Submit quote request</button></div><output id="quoteResult"></output><p class="hint">Demo only. Do not enter personal or confidential information.</p></form></section>
+</main><footer>NorthStar Cargo · Fictional portfolio website <span>Digital analytics learning project</span></footer>
+<script src="app.js"></script></body></html>

@@ -1,0 +1,15 @@
+(() => {
+const dl=window.dataLayer=window.dataLayer||[];
+const track=(event,params={})=>{const payload={event,...params,site_environment:"portfolio_demo"};dl.push(payload);console.info("[dataLayer]",payload);};
+track("page_context",{page_type:"home",page_name:"Cargo home"});
+document.querySelectorAll(".service-link").forEach(b=>b.addEventListener("click",()=>track("select_service",{service_type:b.dataset.service,placement:"service_card"})));
+document.getElementById("heroQuoteButton").addEventListener("click",()=>track("cta_click",{cta_name:"request_quote",cta_location:"hero"}));
+document.getElementById("heroTrackButton").addEventListener("click",()=>track("cta_click",{cta_name:"track_shipment",cta_location:"hero"}));
+document.getElementById("loginButton").addEventListener("click",()=>{track("login",{method:"demo_button",login_status:"simulated"});alert("Demo only: authentication is not connected.");});
+document.getElementById("trackingForm").addEventListener("submit",e=>{e.preventDefault();const ref=document.getElementById("trackingReference").value.trim();if(!ref){track("form_error",{form_name:"shipment_tracking",error_type:"missing_reference"});return;}track("shipment_track",{tracking_result:"demo_result",reference_provided:true});document.getElementById("trackingResult").textContent="Demo result: shipment is In Transit. Simulated response.";});
+const form=document.getElementById("quoteForm"),s1=document.getElementById("quoteStep1"),s2=document.getElementById("quoteStep2"),bar=document.getElementById("progressBar"),label=document.getElementById("stepLabel");let started=false;
+const context=()=>({origin_country:origin.value,destination_country:destination.value,service_type:serviceType.value});
+document.getElementById("continueQuote").addEventListener("click",()=>{if(!origin.value||!destination.value||!serviceType.value){track("form_error",{form_name:"quote_request",form_step:1,error_type:"required_field_missing"});form.reportValidity();return;}if(!started){track("quote_start",context());started=true;}track("quote_step_complete",{form_name:"quote_request",step_number:1,...context()});s1.hidden=true;s2.hidden=false;bar.style.width="100%";label.textContent="STEP 2 OF 2";});
+document.getElementById("backQuote").addEventListener("click",()=>{s2.hidden=true;s1.hidden=false;bar.style.width="50%";label.textContent="STEP 1 OF 2";});
+form.addEventListener("submit",e=>{e.preventDefault();if(s2.hidden)return;const kg=Number(weight.value),cargo=cargoType.value;if(!kg||!cargo){track("form_error",{form_name:"quote_request",form_step:2,error_type:"invalid_shipment_details"});form.reportValidity();return;}const band=kg<100?"under_100kg":kg<1000?"100_999kg":"1000kg_plus";track("quote_step_complete",{form_name:"quote_request",step_number:2,cargo_category:cargo,weight_band:band});track("quote_submit",{...context(),cargo_category:cargo,weight_band:band,quote_status:"submitted_demo"});document.getElementById("quoteResult").textContent="Thank you. Your demo quote request was submitted.";form.reset();s2.hidden=true;s1.hidden=false;bar.style.width="50%";label.textContent="STEP 1 OF 2";started=false;});
+})();
